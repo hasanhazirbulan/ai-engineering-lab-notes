@@ -15,10 +15,12 @@ The opening projects follow a support-ticket classification workflow. Day 01 ins
 | 05 | [Lexical Ticket Search](day-05/README.md) | Rank tickets with word overlap and TF-IDF, then compare Recall@1 and Recall@2. |
 | 06 | [Linear Ticket Router](day-06/README.md) | Train logistic regression with two binary features and select a billing decision threshold. |
 | 07 | [Ticket Triage Benchmark](day-07/README.md) | Compare automatic and manual-review routing policies and reproduce a JSON benchmark report. |
+| 08 | [Threshold Sweep](day-08/README.md) | Select a threshold under a recall constraint and check it on a separate fixture. |
+| 09 | [Calibration Check](day-09/README.md) | Compare Brier scores and observed rates for two prediction sets with equal accuracy. |
 
 ## Run the notebooks
 
-Use a Python 3 kernel in Jupyter or another notebook editor. Open a project's notebook and run its cells from top to bottom. The first seven projects use only the Python standard library. For Day 01, start the notebook with its project folder as the working directory so it can find the included CSV.
+Use a Python 3 kernel in Jupyter or another notebook editor. Open a project's notebook and run its cells from top to bottom. The notebooks use only the Python standard library. For Day 01, start the notebook with its project folder as the working directory so it can find the included CSV.
 
 ## Read the results
 
