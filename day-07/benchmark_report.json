@@ -1,0 +1,54 @@
+{
+  "ticket_count": 6,
+  "results": {
+    "Majority baseline": {
+      "coverage": 1.0,
+      "automatic_accuracy": 0.6666666666666666,
+      "review_ids": [],
+      "automatic_errors": [
+        {
+          "ticket_id": "T001",
+          "actual": "billing",
+          "predicted": "other"
+        },
+        {
+          "ticket_id": "T002",
+          "actual": "billing",
+          "predicted": "other"
+        }
+      ]
+    },
+    "Automatic routing": {
+      "coverage": 1.0,
+      "automatic_accuracy": 0.6666666666666666,
+      "review_ids": [],
+      "automatic_errors": [
+        {
+          "ticket_id": "T002",
+          "actual": "billing",
+          "predicted": "other"
+        },
+        {
+          "ticket_id": "T003",
+          "actual": "other",
+          "predicted": "billing"
+        }
+      ]
+    },
+    "Routing with review": {
+      "coverage": 0.8333333333333334,
+      "automatic_accuracy": 0.8,
+      "review_ids": [
+        "T002"
+      ],
+      "automatic_errors": [
+        {
+          "ticket_id": "T003",
+          "actual": "other",
+          "predicted": "billing"
+        }
+      ]
+    }
+  },
+  "decision_note": "The review policy automatically routes 5 out of 6 tickets, achieving a correct routing rate of 4 out of 5 automated tickets. However, some risk remains as highly-scored incorrect cases like T003 bypass review and get wrongly routed to billing."
+}
