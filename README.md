@@ -1,8 +1,10 @@
-# Build Until Hired — AI Engineer Edition
+# AI Engineering Lab Notes
 
-A project-based AI engineering portfolio by Hasan Hazirbulan. Each project answers a concrete engineering question and includes a runnable example, the assumptions behind it, and checks that a reader can reproduce.
+Reproducible Python notebooks by Hasan Hazirbulan. Each lab isolates one AI engineering technique using a small synthetic fixture and checks you can run locally.
 
-The opening projects follow a support-ticket classification workflow. Day 01 inspects the quality and distribution of labeled inputs. Day 02 uses that distribution to build a majority-class baseline and shows how evaluation metrics can favor different decisions. Day 03 builds a repeatable ingestion and export pipeline. Day 04 keeps related records together when preparing evaluation splits. Day 05 compares two ways of retrieving related tickets. Day 06 trains a binary classifier from scratch and selects its decision threshold on a development fixture. Day 07 benchmarks routing policies and measures the trade-off between coverage and automatic accuracy.
+The series follows a support-ticket workflow from data quality and leakage-safe splitting through retrieval, routing, and evaluation. Days 06–08 form a single routing study covering model training, review policies, and threshold selection.
+
+For an end-to-end software project, see the [Dataset Management API](https://github.com/hasanhazirbulan/dataset-management-api).
 
 ## Project index
 
