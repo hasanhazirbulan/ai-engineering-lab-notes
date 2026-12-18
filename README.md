@@ -6,6 +6,17 @@ The series follows a support-ticket workflow from data quality and leakage-safe 
 
 For an end-to-end software project, see the [Dataset Management API](https://github.com/hasanhazirbulan/dataset-management-api).
 
+## Project retrospective
+
+**Problem.** Headline accuracy hides leakage, imbalance and calibration issues.
+
+**Engineering decision & trade-off.** Isolate one failure mode per reproducible synthetic notebook in a ticket-routing workflow.
+
+**What changed / evidence.** Labs compare equal-accuracy scores, leakage-safe splits, threshold and calibration behavior. These are educational fixtures.
+
+**What I would do differently today.** Add larger independent fixtures and repeated runs; integrate the techniques into a single benchmark pipeline.
+
+
 ## Project index
 
 | Day | Project | What you can reproduce |
